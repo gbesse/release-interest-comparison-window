@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Comparer les signaux GitHub sur les seules journées communes', 'en': 'Compare GitHub signals across shared observation days', 'es': 'Comparar señales de GitHub en días de observación comunes'}
